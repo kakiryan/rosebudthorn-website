@@ -8,15 +8,12 @@
     body {
       margin: 0;
       background: #fff;
+      color: #111;
+      font: 1rem / 1.6 "Comic Sans MS", "Comic Sans", Arial, sans-serif;
     }
 
     main {
-      box-sizing: border-box;
-      min-height: 100vh;
-      min-height: 100svh;
-      display: grid;
-      place-items: center;
-      padding: clamp(16px, 5vw, 48px);
+      padding: clamp(12px, 3vw, 28px) clamp(16px, 5vw, 48px) 48px;
     }
 
     .homepage-image {
@@ -24,7 +21,48 @@
       width: 100%;
       max-width: 900px;
       height: auto;
+      margin-inline: auto;
       image-rendering: pixelated;
+    }
+
+    .club-info {
+      max-width: 62ch;
+      margin: clamp(24px, 5vw, 48px) auto 0;
+    }
+
+    .club-info section + section {
+      margin-top: 32px;
+    }
+
+    h1,
+    h2,
+    h3 {
+      margin: 0 0 8px;
+      line-height: 1.25;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: clamp(1.5rem, 4vw, 2rem);
+    }
+
+    h2 {
+      font-size: 1.35rem;
+    }
+
+    h3 {
+      font-size: 1rem;
+      color: #5024ad;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul {
+      margin: 0;
+      padding-inline-start: 1.5em;
+      list-style-type: square;
     }
   </style>
 </head>
@@ -37,6 +75,34 @@
       height="384"
       alt="Rose Bud Thorn Run/Walk Club in Durham, NC, surrounded by colorful doodles and three stick figures."
     >
+
+    <div class="club-info">
+      <section aria-labelledby="about">
+        <h1 id="about">
+          Second Mondays at 7pm!<br>
+          First Meeting: 1/11/27
+        </h1>
+        <p>Hello! We’re a light-hearted run/walk club in Durham, NC focused on building community and having fun! We want to bring people together to enjoy some movement outside, with no pressure on pace.
+<br>
+<br>
+          Everyone is welcome! The run route will be about 3 miles and the walk route will be about 1.5 miles. We'll meet in the parking lot outside Baldwin Auditorm on Duke East Campus (<a href="https://maps.app.goo.gl/Bdt8zPpfEH7uZYkU7?g_st=ic" target="_blank" rel="noopener">Google Maps</a>).
+          If you’re driving, street parking on West Markham Avenue or on nearby neighborhood is probably your best bet. 
+        </p>
+      </section>
+
+      <section aria-labelledby="name">
+        <h2 id="name">What does Rose Bud Thorn mean?</h2>
+        <p>Rose, bud, and thorn is a nice prompt we like to use to check in with each other.</p>
+        <ul>
+          <li><strong>Rose</strong>: something good that happened! </li>
+          <li><strong>Bud</strong>: something you’re looking forward to.</li>
+          <li><strong>Thorn</strong>: something that’s been hard.</li>
+        </ul>
+        <p>We want to foster a communty of friends and neighbors who support each other in good times and hard times, too.</p>
+        <br>
+        We hope to see you at our next meet-up! 
+      </section>
+    </div>
   </main>
 </body>
 </html>
